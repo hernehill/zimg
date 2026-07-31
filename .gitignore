@@ -42,3 +42,7 @@ build/
 #luaJIT headers
 deps/LuaJIT-2.0.3/
 
+# HH
+_rez_build
+.vscode
+.idea
